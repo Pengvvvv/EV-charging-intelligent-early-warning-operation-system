@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kmodule xmlns="http://www.drools.org/xsd/kmodule">
+    <!-- 定义 Drools 的模块配置文件，根元素为 kmodule -->
+
+    <!-- 定义第一个知识库 -->
+    <kbase name="rules" packages="data">
+        <!--
+            kbase（知识库）：定义规则集合的存储位置。
+            - name="rules"：知识库的名称。
+            - packages="data"：指定规则文件所在的包路径。
+        -->
+        <ksession name="ksession-rules"/>
+        <!--
+            ksession（知识会话）：定义一个规则会话，用于与规则引擎交互。
+            - name="ksession-rules"：会话的名称。
+        -->
+    </kbase>
+
+    <!-- 定义第二个知识库 -->
+    <kbase name="newrules" packages="data">
+        <!--
+            - name="newrules"：知识库的名称。
+            - packages="data"：与第一个知识库共享相同的规则包路径。
+        -->
+        <ksession name="new-rules"/>
+        <!--
+            - name="new-rules"：会话的名称，用于与此知识库交互。
+        -->
+    </kbase>
+
+    <!-- 定义第三个知识库 -->
+    <kbase name="rule" packages="rules">
+        <!--
+            - name="rule"：知识库的名称。
+            - packages="rules"：与前两个知识库不同的规则包路径。
+        -->
+        <ksession name="ks-rules"/>
+        <!--
+            - name="ks-rules"：会话的名称，用于与此知识库交互。
+        -->
+    </kbase>
+</kmodule>

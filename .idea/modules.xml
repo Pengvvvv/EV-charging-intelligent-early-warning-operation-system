@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/EV-charging-intelligent-early-warning-operation-system.iml" filepath="$PROJECT_DIR$/.idea/EV-charging-intelligent-early-warning-operation-system.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lineloss/lineloss.iml" filepath="$PROJECT_DIR$/lineloss/lineloss.iml" />
+    </modules>
+  </component>
+</project>

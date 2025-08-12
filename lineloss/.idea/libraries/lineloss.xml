@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="lineloss">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/amie_plus_src.jar!/" />
+      <root url="jar://$PROJECT_DIR$/amie_plus.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 根模块描述文件，用于定义Java模块的基本配置 -->
+<module type="JAVA_MODULE" version="4">
+  <!-- 定义模块根管理器 -->
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <!-- 指定编译输出目录排除配置 -->
+    <exclude-output />
+
+    <!-- 配置模块的内容根目录 -->
+    <content url="file://$MODULE_DIR$">
+      <!-- 定义源文件夹路径，isTestSource="false" 表示不是测试文件夹 -->
+      <sourceFolder url="file://$MODULE_DIR$/java" isTestSource="false" />
+    </content>
+
+    <!-- 指定继承的 JDK 配置 -->
+    <orderEntry type="inheritedJdk" />
+
+    <!-- 标记模块的源文件夹条目，forTests="false" 表示非测试用源文件夹 -->
+    <orderEntry type="sourceFolder" forTests="false" />
+
+    <!-- 声明模块依赖的库文件 -->
+    <orderEntry type="library" name="lib" level="project" />
+    <orderEntry type="library" name="lib1" level="project" />
+  </component>
+</module>
